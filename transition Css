@@ -1,0 +1,15 @@
+.kotak {
+  width: 200px;
+  height: 200px;
+  background-color: green;
+  margin: 100px;
+  transition: 1s;
+  /*transition-duration: 1s;
+  transition-property: all;
+  transition-delay: 0.9s;
+  transition-timing-function: ease-in-out;*/
+}
+.kotak:hover{
+  transform: rotate(45deg);
+ margin-left: 300px;
+}
